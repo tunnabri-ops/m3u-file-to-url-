@@ -1,0 +1,3 @@
+# m3u-file-to-url-
+
+M3U to URL Stream Converter & Extractor is a web tool that turns M3U/M3U8 playlists into clean, shareable stream URLs. The React front end (`src/App.tsx`, about 33 KB) parses uploaded playlists, extracts channel names, logos and categories, previews streams with an HLS player, checks stream health, and exports results, while an optional Python FastAPI backend (`backend/main.py`) saves playlists under custom slugs, serves them as raw M3U endpoints for VLC, Kodi and TiviMate, and probes stream health in bulk. It runs as a static front end on its own and talks to the backend only when one is configured.
